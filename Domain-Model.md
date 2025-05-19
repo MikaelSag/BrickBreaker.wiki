@@ -1,0 +1,1 @@
+![Domain Model](https://github.com/user-attachments/assets/3685fadd-24e3-4509-99b8-4f6e685ec3ae)
